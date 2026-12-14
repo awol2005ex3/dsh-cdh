@@ -78,7 +78,7 @@ const DEFAULTS = {
  *
  * 全部字段 volatile：改完即生效，无需重启（每个请求都现读配置）。
  */
-export const CdhConfigSchema = z.object({
+export const CdhConfigSchema : z<any> = z.object({
   host: z.string().default(DEFAULTS.host).volatile().description(
     'Cloudera Manager 主机名或 IP，可带端口（如 cm.example.com 或 cm.example.com:7180）',
   ),
